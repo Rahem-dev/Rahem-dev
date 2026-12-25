@@ -6,9 +6,9 @@ AI Integration Engineer at Visioned Tech, building software end to end: language
 
 ## Products
 
-**Stride**: a fitness and coaching platform in Arabic and English. Trainees manage training, nutrition and recovery in one place, while coaches run clients, programs and check-ins from a dedicated workspace.
+**Stride** (in development): a fitness and coaching platform in Arabic and English. Trainees manage training, nutrition and recovery in one place, while coaches run clients, programs and check-ins from a dedicated workspace.
 
-**Baqi**: a budgeting app for Saudi Arabia and Egypt. It follows the salary cycle instead of the calendar month and turns bank SMS messages into a clear view of what's left to spend.
+**Baqi** (in development): a budgeting app for Saudi Arabia and Egypt. It follows the salary cycle instead of the calendar month and turns bank SMS messages into a clear view of what's left to spend.
 
 Both are private codebases. Screens and details are on the [portfolio](https://rahem-dev.github.io/#work).
 
